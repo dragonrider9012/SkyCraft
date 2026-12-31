@@ -1,7 +1,7 @@
 name: build
 on: [push, workflow_dispatch]
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,3 +27,11 @@ jobs:
           printf 'online-mode=false\nlevel-seed=7\n' > run/server.properties
           timeout 600 ./gradlew runServer --args="nogui" 2>&1 | tee smoke.log
           grep -q "RIMEHOLD SMOKE OK" smoke.log
+      - name: Update the direct download
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp build/libs/rimehold-[0-9]*[0-9].jar rimehold.jar
+          gh release view latest-build >/dev/null 2>&1 || gh release create latest-build --prerelease --target "$GITHUB_SHA" --title "Latest test build" --notes "Always the newest build that passed its checks. Update Rimehold.bat downloads it for you."
+          gh release upload latest-build rimehold.jar --clobber
