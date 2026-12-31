@@ -1,0 +1,20 @@
+{
+  "item.rimehold.raw_rimesteel": "Raw Rimesteel",
+  "item.rimehold.rimesteel_ingot": "Rimesteel Ingot",
+  "item.rimehold.rimesteel_sword": "Rimesteel Sword",
+  "item.rimehold.rimesteel_greatsword": "Rimesteel Greatsword",
+  "item.rimehold.rimesteel_war_axe": "Rimesteel War Axe",
+  "item.rimehold.barrow_blade": "Barrow Blade",
+  "item.rimehold.quiet_kings_oath": "The Quiet King's Oath",
+  "block.rimehold.rimesteel_ore": "Rimesteel Ore",
+  "entity.rimehold.draugr": "Draugr",
+  "entity.rimehold.bandit": "Bandit",
+  "entity.rimehold.bandit_captain": "Bandit Captain",
+  "entity.rimehold.quiet_king": "The Quiet King",
+  "entity.rimehold.npc": "Villager of Rimehold",
+  "key.categories.rimehold": "Rimehold",
+  "key.rimehold.power_attack": "Power Attack",
+  "key.rimehold.stillness": "Use Stillness",
+  "key.rimehold.skills": "Skills",
+  "key.rimehold.journal": "Journal"
+}

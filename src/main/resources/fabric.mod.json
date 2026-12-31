@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rimehold",
+  "version": "${version}",
+  "name": "Rimehold",
+  "description": "An original open-world fantasy RPG set in a frozen, ring-shaped province.",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.rimehold.Rimehold"],
+    "client": ["dev.rimehold.client.RimeholdClient"]
+  },
+  "mixins": ["rimehold.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "rimehold:item/quiet_kings_oath"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.rimehold.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["LivingEntityMixin", "ResultSlotMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

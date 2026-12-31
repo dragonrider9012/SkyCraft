@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:overworld",
+  "generator": {
+    "type": "rimehold:realm",
+    "biome_source": { "type": "minecraft:fixed", "biome": "minecraft:snowy_taiga" }
+  }
+}
